@@ -1,0 +1,27 @@
+[project]
+name = "rag-777"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Driss", email = "ddkhissi034@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "chromadb>=1.5.9",
+    "ipykernel>=7.4.0",
+    "langchain-chroma>=1.1.0",
+    "langchain-community>=0.4.0",
+    "langchain-ollama>=1.0.0",
+    "langchain-text-splitters>=1.2.0",
+    "pypdf>=7.3.0",
+    "python-dotenv>=1.2.4",
+    "streamlit>=1.68.0",
+]
+
+[project.scripts]
+rag-777 = "rag_777:main"
+
+[build-system]
+requires = ["uv_build>=0.13.0,<0.14.0"]
+build-backend = "uv_build"
