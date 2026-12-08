@@ -1,17 +1,13 @@
 # RAG-777
 
 Application Streamlit pour interroger des fichiers PDF avec LangChain, Chroma et Ollama en local.
+## Notebook Jupyter
 
-## Démarrage sous Windows / PowerShell
+Le notebook [`Untitled-1.ipynb`](Untitled-1.ipynb) présente un exemple de RAG appliqué au rapport financier annuel 2023 de l’OCP. Il charge et découpe un PDF, indexe ses passages dans Chroma avec les embeddings Ollama, puis utilise `llama3.2` pour répondre aux questions. Il contient également une étape d’évaluation de l’ancrage des réponses dans le contexte fourni.
 
-Depuis la racine du projet :
+Le chemin du PDF dans le notebook est actuellement configuré pour un fichier local. Modifiez la variable `pdf_file` pour indiquer l’emplacement de votre propre document avant d’exécuter les cellules.
 
-```powershell
-uv sync
-ollama pull nomic-embed-text
-ollama pull llama3.2
-uv run streamlit run app.py
-```
+
 
 Ollama doit être installé et lancé. L’application utilise par défaut son API locale à `http://localhost:11434`. Dans la barre latérale, vous pouvez changer l’adresse ainsi que les modèles d’embeddings et de chat.
 
@@ -19,7 +15,5 @@ Dans l’application, ajoutez vos PDF, cliquez **Indexer les PDF**, puis posez v
 
 Les paramètres `OLLAMA_BASE_URL` peuvent aussi être fournis dans l’environnement. Exemple PowerShell :
 
-```powershell
-$env:OLLAMA_BASE_URL = "http://localhost:11434"
-```
+
 "# projet_lire_pdf" 
